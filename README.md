@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi all, I'm HarborJones 👋
 
-<!--
-**HarborJones/HarborJones** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer who enjoys birdwatching and calligraphy
 
-Here are some ideas to get you started:
+I'm a AI engineer. Small tools, big plans.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Random fact
+
+- ⚡ I read changelogs for fun.
+
+## Quick intro
+
+- 🔭 Currently building a parser for an obscure format
+- 🎯 Interested in CLI design and testing
+
+## Toolbox
+
+- Python & PyTorch, Python & FastAPI, Java, Rust & Linux, C++
+
+## Away from the keyboard
+
+- Never far from tea
+- Always up for a good book recommendation
+
+## Languages
+
+- Conversational Danish
+
+_That's all for now — have a great day._
